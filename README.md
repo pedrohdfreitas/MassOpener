@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/massopener-icon.png" alt="Logo do MassOpener" height="110">
+<img src="MassOpener/assets/massopener-icon.png" alt="Logo do MassOpener" height="110">
 
 # MassOpener
 
@@ -15,7 +15,7 @@ Cole seus Item IDs, gere os links do Admin Listing da Shopee, abra os anúncios 
 
 <br>
 
-<img src="docs/img/05-visao-geral-em-uso.png" alt="Interface do MassOpener durante uma abertura em lotes" width="880">
+<img src="MassOpener/docs/img/05-visao-geral-em-uso.png" alt="Interface do MassOpener durante uma abertura em lotes" width="880">
 
 </div>
 
@@ -57,7 +57,7 @@ Não há instalação, servidor ou conta. Basta abrir um arquivo HTML no Chrome,
 ## Demonstração
 
 <div align="center">
-<img src="docs/img/fluxo-demo.gif" alt="Demonstração do fluxo completo: colar IDs, gerar links, abrir em lotes e copiar para o Case Tracker" width="760">
+<img src="MassOpener/docs/img/fluxo-demo.gif" alt="Demonstração do fluxo completo: colar IDs, gerar links, abrir em lotes e copiar para o Case Tracker" width="760">
 <br>
 <sub>O fluxo completo: colar os IDs, gerar os links, abrir em lotes e copiar para o Case Tracker.</sub>
 </div>
@@ -68,11 +68,11 @@ A interface é organizada em três cards, na ordem de uso. O indicador no topo m
 
 | 1. Inserir anúncios | 2. Abrir anúncios |
 | :---: | :---: |
-| <img src="docs/img/02-card1-inserir.png" alt="Card 1: Inserir anúncios" width="380"> | <img src="docs/img/03-card2-abrindo.png" alt="Card 2: Abrir anúncios" width="380"> |
+| <img src="MassOpener/docs/img/02-card1-inserir.png" alt="Card 1: Inserir anúncios" width="380"> | <img src="MassOpener/docs/img/03-card2-abrindo.png" alt="Card 2: Abrir anúncios" width="380"> |
 | <sub>Aba de destino, Shop ID, lista de IDs e contadores ao vivo.</sub> | <sub>Indicadores, barra de progresso e abertura em lotes.</sub> |
 
 <div align="center">
-<img src="docs/img/06-card3-case-tracker.png" alt="Card 3: Preparar IDs para o Case Tracker" width="760">
+<img src="MassOpener/docs/img/06-card3-case-tracker.png" alt="Card 3: Preparar IDs para o Case Tracker" width="760">
 <br>
 <sub><b>3. Preparar IDs para o Case Tracker</b>: os 19 primeiros IDs, prontos para copiar.</sub>
 </div>
@@ -95,7 +95,7 @@ A interface é organizada em três cards, na ordem de uso. O indicador no topo m
 > [!TIP]
 > Use o **`MassOpen-single.html`**. É um arquivo único e independente: já contém o visual, a lógica e as imagens, e funciona sem internet.
 
-1. Abra o [`MassOpen-single.html`](MassOpen-single.html) aqui no GitHub e clique em **Download raw file** (ícone de download no canto superior direito do arquivo). Também é possível baixar o repositório inteiro em **Code → Download ZIP**.
+1. Abra o [`MassOpen-single.html`](MassOpener/MassOpen-single.html) aqui no GitHub e clique em **Download raw file** (ícone de download no canto superior direito do arquivo). Também é possível baixar o repositório inteiro em **Code → Download ZIP**.
 2. Conecte a VPN e entre no **Admin Listing** no Google Chrome.
 3. Dê dois cliques no arquivo baixado para abri-lo no Chrome.
 4. Na primeira vez, [libere os pop-ups](#pop-ups-do-chrome) (configuração única, leva cerca de um minuto).
@@ -103,7 +103,7 @@ A interface é organizada em três cards, na ordem de uso. O indicador no topo m
 Ao abrir o arquivo, você verá esta tela, pronta para receber os IDs:
 
 <div align="center">
-<img src="docs/img/01-visao-geral-vazio.png" alt="Tela inicial do MassOpener" width="760">
+<img src="MassOpener/docs/img/01-visao-geral-vazio.png" alt="Tela inicial do MassOpener" width="760">
 </div>
 
 > [!NOTE]
@@ -124,7 +124,7 @@ O uso tem três etapas, que correspondem aos três cards da tela. Cada etapa tem
 ### 1. Inserir anúncios
 
 <div align="center">
-<img src="docs/img/07-seletor-info-logs.png" alt="Seletor segmentado entre Info e Logs (Reason Code)" width="300">
+<img src="MassOpener/docs/img/07-seletor-info-logs.png" alt="Seletor segmentado entre Info e Logs (Reason Code)" width="300">
 <br>
 <sub>Seletor da aba de destino, aqui com <b>Logs (Reason Code)</b> escolhido.</sub>
 </div>
@@ -207,7 +207,7 @@ Com a opção **Logs (Reason Code)**, o link usa `tab=Log` no lugar de `tab=Info
 Abrir centenas de abas de uma vez pode travar o navegador. Por isso a lista é dividida em lotes do tamanho definido em **Anúncios por lote** (padrão 20; se o campo for deixado vazio ou em zero, vale 20).
 
 <div align="center">
-<img src="docs/img/11-indicadores-lotes.png" alt="Indicadores, barra de progresso e botão de abertura do card Abrir anúncios" width="400">
+<img src="MassOpener/docs/img/11-indicadores-lotes.png" alt="Indicadores, barra de progresso e botão de abertura do card Abrir anúncios" width="400">
 <br>
 <sub>Indicadores, progresso e botão do próximo lote.</sub>
 </div>
@@ -245,13 +245,13 @@ Quando o último lote é aberto, as três etapas do indicador superior ficam mar
 Por padrão, o Chrome pode permitir **apenas uma aba por clique**. Se isso acontecer, a ferramenta mostra o aviso **"O Chrome está bloqueando as abas"** e guarda os anúncios que não abriram. Nenhum link é perdido.
 
 <div align="center">
-<img src="docs/img/04-card2-popups-bloqueados.png" alt="Aviso de pop-ups bloqueados no card Abrir anúncios" width="400">
+<img src="MassOpener/docs/img/04-card2-popups-bloqueados.png" alt="Aviso de pop-ups bloqueados no card Abrir anúncios" width="400">
 </div>
 
 ### Liberar pop-ups (uma única vez)
 
 <div align="center">
-<img src="docs/img/10-popups-animacao.gif" alt="Animação mostrando como adicionar file:///* aos pop-ups permitidos do Chrome" width="480">
+<img src="MassOpener/docs/img/10-popups-animacao.gif" alt="Animação mostrando como adicionar file:///* aos pop-ups permitidos do Chrome" width="480">
 <br>
 <sub>O mesmo passo a passo está no botão <b>Como funciona</b>, dentro do programa.</sub>
 </div>
@@ -389,9 +389,9 @@ Se o navegador negar o acesso à área de transferência, a ferramenta tenta um 
 O fluxo foi desenvolvido e testado para o Google Chrome no computador. A interface se adapta a telas pequenas, mas abrir muitas abas em lote é pensado para o computador.
 
 <div align="center">
-<img src="docs/img/09-mobile-inserir.png" alt="Interface no celular: card Inserir anúncios" width="230">
+<img src="MassOpener/docs/img/09-mobile-inserir.png" alt="Interface no celular: card Inserir anúncios" width="230">
 &nbsp;&nbsp;
-<img src="docs/img/09-mobile-abrir.png" alt="Interface no celular: card Abrir anúncios" width="230">
+<img src="MassOpener/docs/img/09-mobile-abrir.png" alt="Interface no celular: card Abrir anúncios" width="230">
 </div>
 </details>
 
@@ -418,7 +418,7 @@ Detalhes de funcionamento:
 - Cada aba é aberta sem manter referência à janela original (`opener` zerado).
 
 <div align="center">
-<img src="docs/img/08-guia-como-funciona.png" alt="Guia Como funciona dentro do programa" width="760">
+<img src="MassOpener/docs/img/08-guia-como-funciona.png" alt="Guia Como funciona dentro do programa" width="760">
 <br>
 <sub>O botão <b>Como funciona</b> abre este guia dentro do próprio programa.</sub>
 </div>
