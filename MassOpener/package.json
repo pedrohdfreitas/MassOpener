@@ -1,0 +1,15 @@
+{
+  "name": "massopener",
+  "version": "2.0.0",
+  "description": "MassOpener: abertura de anúncios em massa no Admin Listing da Shopee e preparação de IDs para o Case Tracker.",
+  "license": "Apache-2.0",
+  "author": "Pedro Freitas",
+  "private": true,
+  "scripts": {
+    "build": "python3 build-single.py",
+    "check": "python3 build-single.py --check",
+    "test": "node tests/parser.test.js",
+    "test:e2e": "python3 tests/e2e.py",
+    "serve": "python3 -m http.server 8000"
+  }
+}
